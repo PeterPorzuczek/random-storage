@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Day One Ventures",
+    "url": "https://dayoneventures.com/",
+    "portfolio": [
+      {
+        "domain": "world.org",
+        "description": "Identity as a public utility",
+        "founders": "Sam Altman / Alex Blania",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/f23cd3d8cc6e8ac55590837496def53c353a6587-2288x576.png"
+      },
+      {
+        "domain": "you.com",
+        "description": "The AI Search Engine You Control",
+        "founders": "Richard Socher",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/ddbf9645f57609f0d52e80c5c0d6ceffdc5dcb11-1200x400.png"
+      },
+      {
+        "domain": "symbolica.ai",
+        "description": "Building structured cognitive architectures for machines.",
+        "founders": "George Morgan",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/af76218984e735e0c25743320acf7fc531339222-1088x212.png"
+      },
+      {
+        "domain": "inv.tech",
+        "description": "AI-accelerated workflow outsourcing and optimization",
+        "founders": "Francis Pedraza",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/047d2fae1ed0a101238da09a6d674ec5a28cbf85-1165x274.png"
+      },
+      {
+        "domain": "abelpolice.com",
+        "description": "Empowering police to service their communities using AI",
+        "founders": "Daniel Francis",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/78b8bc551beef60cd9bae8444538d25b474e86d6-4787x1922.png"
+      },
+      {
+        "domain": "regie.ai",
+        "description": "AI-powered content",
+        "founders": "Srinath Sridhar / Matt Millen",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/a92e9d49d6d4b00b4a9a3d3cf3dd5907060ef86f-550x140.svg"
+      },
+      {
+        "domain": "moonhub.xyz",
+        "description": "Find top job candidates using AI",
+        "founders": "Nancy Xu",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/aa3115a49486f76616cc88702fd692bfa86685b1-287x58.png",
+        "status": "EXIT"
+      },
+      {
+        "domain": "ava.me",
+        "description": "Real-time AI-based captioning",
+        "founders": "Thibault Duchemin",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/1c2b1f311c22af9475e54b1fbfaae5fe1814f7fa-2160x706.png"
+      },
+      {
+        "domain": "enso.org",
+        "description": "Extract knowledge from complex data workflows",
+        "founders": "Wojciech Daniło / Sylwia Brodacka",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/15e76c5caab64228cb5a2ec7a148c2c7764ab50a-205x86.png"
+      },
+      {
+        "domain": "knowherenews.com",
+        "description": "Impartial News",
+        "founders": "Nathaniel Barling / Dylan Rhodes",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/33318fc50e47989c26b88c44b4330ca2e464f82c-535x124.png",
+        "status": "EXIT"
+      },
+      {
+        "domain": "doordash.com",
+        "description": "Maps for self-driving vehicles",
+        "founders": "Andrew Kouri",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/96a88d7fc73cd2c28ef6ca7aac411764c97b01ca-500x150.png",
+        "status": "EXIT"
+      },
+      {
+        "domain": "snafurecords.com",
+        "description": "Discovering and underwriting musicians using AI",
+        "founders": "Ankit Desai",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/815354cd1be98c99f584fbf7e4c948a85b42766d-512x200.png"
+      },
+      {
+        "domain": "calypsoai.com",
+        "description": "Develop, train, deploy, and secure AI",
+        "founders": "Neil Serebryany",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/89b3ad4b514f4d1c9230422edc0da33545ee3a74-997x125.png"
+      },
+      {
+        "domain": "wordware.ai",
+        "description": "Gives everyone the power of AI workflows",
+        "founders": "Filip Kozera",
+        "logo": "https://cdn.sanity.io/images/uzzezpr2/production/1bf06522fe96c4a309f3c6b35f6126da6ccc5248-3733x600.png"
+      }
+    ]
+  },
+  {
+    "name": "Daftcode",
+    "url": "https://daftcode.pl/",
+    "portfolio": [
+      {
+        "name": "Nethone",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/logo-nethone-purple-rgb.svg",
+        "description": "Data-driven fraud prevention solution"
+      },
+      {
+        "name": "Mangopay",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/mangopay-dc.svg",
+        "description": "Modular payment infrastructure for platforms and marketplaces"
+      },
+      {
+        "name": "Straal",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/straal.svg",
+        "description": "Comprehensive payment solution"
+      },
+      {
+        "name": "MyEupay",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/myeupay-dc.svg",
+        "description": "Innovative payment provider offering tailored solutions"
+      },
+      {
+        "name": "Elympics",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/elympics.svg",
+        "description": "Full package for web3 games"
+      },
+      {
+        "name": "Skriware",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/skriware.svg",
+        "description": "STEAM education"
+      },
+      {
+        "name": "Climatica",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/climatica.svg",
+        "description": "Helping businesses grow despite climate risks"
+      },
+      {
+        "name": "Indoorway",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/indoorway.svg",
+        "description": "Data-driven optimization for manufacturers"
+      },
+      {
+        "name": "Oxla",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/oxla.svg",
+        "description": "World’s fastest distributed database"
+      },
+      {
+        "name": "Booksy",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/booksy.svg",
+        "description": "Booking system for health & beauty services"
+      },
+      {
+        "name": "Tylko",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/tylko.svg",
+        "description": "Tailor-made shelves and wardrobes"
+      },
+      {
+        "name": "PerfectGym",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/perferctgym.svg",
+        "description": "ERP solution for gym & fitness clubs"
+      },
+      {
+        "name": "DaftMobile",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/daftmobile.svg",
+        "description": "Mobile app studio"
+      },
+      {
+        "name": "RestaurantClub",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/restauratclub.svg",
+        "description": "Booking system for restaurants"
+      },
+      {
+        "name": "Travelyn",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/travelyn.svg",
+        "description": "Interlining flights search technology"
+      },
+      {
+        "name": "Focusly",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/focusly.svg",
+        "description": "Meditation app helping users to slow down"
+      },
+      {
+        "name": "Skilup",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/skilup.svg",
+        "description": "Insights from business books in audio format"
+      },
+      {
+        "name": "Przygotowane",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/przygotowane.svg",
+        "description": "Cooking made simple"
+      },
+      {
+        "name": "Fitney",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/fitney.svg",
+        "description": "Training app for stay-at-home fitness enthusiasts"
+      },
+      {
+        "name": "Usertive",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/usertive.svg",
+        "description": "Boutique web design & development studio"
+      },
+      {
+        "name": "Notify",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/notify.svg",
+        "description": "Mass mobile communications"
+      },
+      {
+        "name": "Performante",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/performante.svg",
+        "description": "Digital marketing agency"
+      },
+      {
+        "name": "Siejemy",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/siejemy.svg",
+        "description": "Vertical farming"
+      },
+      {
+        "name": "Kryptonim",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/kryptonim.svg",
+        "description": "Hassle-free crypto exchange"
+      },
+      {
+        "name": "Unamo",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/unamo.svg",
+        "description": "Digital marketing platform"
+      },
+      {
+        "name": "HeyDaily",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/heydaily.svg",
+        "description": "Engagement tool for influencers"
+      },
+      {
+        "name": "CannaHempLab",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/cannahemplab.svg",
+        "description": "CBD-based products by cannabis experts"
+      },
+      {
+        "name": "SentiOne",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/sentione.svg",
+        "description": "AI-powered social listening"
+      },
+      {
+        "name": "ElPassion",
+        "logo": "https://daftcode.pl/wp-content/uploads/2025/02/elpassion.svg",
+        "description": "Product design & development agency"
+      }
+    ]
+  },
+  {
+    "name": "Black Pearls VC",
+    "url": "https://blackpearls.vc/",
+    "portfolio": [
+      {
+        "name": "GoCardless",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2022/10/gocardless-logo-bpvc.jpg",
+        "description": "Global unicorn and leader in direct bank payments"
+      },
+      {
+        "name": "Nordigen",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2022/07/nordigen-exited.jpg",
+        "description": "Acquired to global unicorn GoCardless",
+        "status": "EXIT"
+      },
+      {
+        "name": "Telemedico",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/02/telemedi-co-logo-ft.jpg",
+        "description": "Exited to Mavie Next",
+        "status": "EXIT"
+      },
+      {
+        "name": "Skyrise.Tech",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/skyrise-exit-logo-ft.jpg",
+        "description": "Acquired by NASDAQ listed company Etteplan",
+        "status": "EXIT"
+      },
+      {
+        "name": "Swotzy",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2023/08/swotzy.jpg",
+        "description": "Last-mile delivery accessible to all businesses"
+      },
+      {
+        "name": "Traxlo",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2022/12/traxlo.jpg",
+        "description": "Retail execution tasks marketplace"
+      },
+      {
+        "name": "Wordware",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2024/08/wordware-logo-bpvc.png",
+        "description": "IDE for Building AI Agents with NLP"
+      },
+      {
+        "name": "Tapline",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2023/04/tapline-logo-black-pearls-vc-portfolio.jpg",
+        "description": "Turns SaaS recurring revenues into non dilutive growth capital"
+      },
+      {
+        "name": "Ondato",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2023/04/ondato-logo-black-pearls-vc-portfolio.jpg",
+        "description": "Beat the Challenge of KYC, KYB, and AML"
+      },
+      {
+        "name": "Simpl.rent",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2023/05/simplrent.jpg",
+        "description": "Safe renting for all parties"
+      },
+      {
+        "name": "Wonderway",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2022/01/wonderway.jpg",
+        "description": "Data-driven sales training"
+      },
+      {
+        "name": "Tidaro",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2023/06/tidaro.png",
+        "description": "Workplace management with a focus on YOU"
+      },
+      {
+        "name": "Surveily",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2022/01/surveily.png",
+        "description": "Improve Safety & Productivity of Your Manufacturing"
+      },
+      {
+        "name": "Certifier",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/11/certifier-logo-1.jpg",
+        "description": "Design, build, issue, and send certificates to anyone"
+      },
+      {
+        "name": "heavyfinance",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/11/heavyfinance-logo.jpg",
+        "description": "A borderless lending marketplace, where farmers meet investors"
+      },
+      {
+        "name": "Fluentbe",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/11/fluentbe-logo.jpg",
+        "description": "English Online with a world-class teacher"
+      },
+      {
+        "name": "Deep-image.AI",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/deep-image-logo-ft.jpg",
+        "description": "Neural network image enhancer"
+      },
+      {
+        "name": "IamIP",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/07/iamip-logo-ft.jpg",
+        "description": "Web based patent management platform"
+      },
+      {
+        "name": "Gyfted",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/07/gyfted-logo-ft.jpg",
+        "description": "Figure yourself out. Be yourself at work. De-risk your remote hiring."
+      },
+      {
+        "name": "Autenti",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/autenti-logo-ft.jpg",
+        "description": "Sign documents online. With one click."
+      },
+      {
+        "name": "eAgronom",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/eagronom-logo-bpvc-1.png",
+        "description": "Enabling grain farmers to focus on farming"
+      },
+      {
+        "name": "Insly",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/insly-logo-ft.jpg",
+        "description": "Efficiency-increasing software tool for insurance brokers and agents"
+      },
+      {
+        "name": "Teamscope",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/teamscope-logo-ft.jpg",
+        "description": "A.I. driven talent analytics platform for executive search professionals"
+      },
+      {
+        "name": "infoShare Academy",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/isa-logo-ft.jpg",
+        "description": "infoShare Academy is software career accelerator"
+      },
+      {
+        "name": "Enso.org",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/enso-black-pearls-vc-1.jpg",
+        "description": "Get insights you can rely on. In real time."
+      },
+      {
+        "name": "Prosoma",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/prosoma-logo-ft.jpg",
+        "description": "The world’s first digital therapeutics programme, designed specifically for cancer patients"
+      },
+      {
+        "name": "Xopero",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/xopero-logo-ft.jpg",
+        "description": "Data protection solutions necessary for protecting companies from data loss, ransomware, hardware failure and many more"
+      },
+      {
+        "name": "iGRID",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/igrid-logo-ft.jpg",
+        "description": "Industrial Internet of Things solutions for energy producers and distributors."
+      },
+      {
+        "name": "Green Goods",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/greengoods-logo-ft.jpg",
+        "description": "Marine algae growing and applications"
+      },
+      {
+        "name": "Nanoxo",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/nanoxo-logo-ft.jpg",
+        "description": "True non toxic quantum dots"
+      },
+      {
+        "name": "Voice Lab",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/voicelab-logo-ft.jpg",
+        "description": "Groundbreaking speech technologies"
+      },
+      {
+        "name": "RTCLab",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/rtclab-logo-ft.jpg",
+        "description": "Simple and reliable video communication platform in your browser."
+      },
+      {
+        "name": "Inpharmica",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/inpharmica-logo-ft.jpg",
+        "description": "Next generation pain-killers."
+      },
+      {
+        "name": "Piktorex",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/piktorex-logo-ft.jpg",
+        "description": "Exited",
+        "status": "EXIT"
+      },
+      {
+        "name": "Deep.BI",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2020/01/deepbi-logo-ft.jpg",
+        "description": "Exited",
+        "status": "EXIT"
+      },
+      {
+        "name": "Solwit",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/solwit-logo-ft.jpg",
+        "description": "Exited",
+        "status": "EXIT"
+      },
+      {
+        "name": "Nomi Biotech",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2021/06/nomi-logo-ft.jpg",
+        "description": "Exited",
+        "status": "EXIT"
+      },
+      {
+        "name": "PHK",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2017/01/PHK-1.png",
+        "description": "Exited",
+        "status": "EXIT"
+      },
+      {
+        "name": "Everytap",
+        "logo": "https://blackpearls.vc/wp-content/uploads/2017/02/evrtp.png",
+        "description": "Exited",
+        "status": "EXIT"
+      }
+    ]
+  },
+  {
+    "name": "Redbrick",
+    "url": "https://www.rdbrck.com/",
+    "portfolio": [
+      {
+        "name": "Animoto",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/163c99d0f829cdeee78cf5493f052c2920ffdb44-232x64.svg",
+        "url": "https://animoto.com/"
+      },
+      {
+        "name": "Delivra",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/be61fb9e1eb4e61e1eadd10b7cec1c5faa842e6d-166x64.svg",
+        "url": "https://www.delivra.com/"
+      },
+      {
+        "name": "Duplex",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/8435f1f9e5d47b127f34bee10e0fef2bc1259d14-144x65.svg",
+        "url": "https://www.rdbrck.com/duplex/"
+      },
+      {
+        "name": "Leadpages",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/de3070eb239016afa29f4e0fe2c88a7f2fc38055-549x122.png?q=75&fit=clip&auto=format",
+        "url": "https://www.leadpages.com/"
+      },
+      {
+        "name": "Paved",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/60cfd064c6e1369aeff83c10b0354ba27939905c-128x65.svg",
+        "url": "https://www.paved.com/"
+      },
+      {
+        "name": "Shift",
+        "logo": "https://cdn.sanity.io/images/sb4bkg44/production/e494c21eedb2225f769048dd68347b0712d69bd1-166x64.svg",
+        "url": "https://tryshift.com/"
+      }
+    ]
+  }
+]
